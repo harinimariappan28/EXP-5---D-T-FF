@@ -103,5 +103,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 ●	How can a chain of T flip-flops be used to build an asynchronous binary counter?
 
 ## Result
+<img width="1892" height="863" alt="Screenshot 2026-12-07 152029" src="https://github.com/user-attachments/assets/401c4726-66f7-4ab2-934b-6d93eb238982" />
+<img width="1602" height="852" alt="Screenshot 2026-12-07 152049" src="https://github.com/user-attachments/assets/caf84250-15e7-4d44-88c4-316e5d1827a5" />
 
 Thus, the D Flip-Flop and T Flip-Flop were designed, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
